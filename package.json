@@ -1,0 +1,22 @@
+{
+  "name": "gpt-6.3-astra-shunran",
+  "version": "1.0.0",
+  "description": "春嵐 / Shunran · a fan-made music video in Canvas 2D",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node scripts/film.cjs frame 2779",
+    "frame": "node scripts/film.cjs frame",
+    "clip": "node scripts/film.cjs clip",
+    "film": "node scripts/film.cjs film",
+    "ink": "node scripts/ink.cjs",
+    "test": "node scripts/film.cjs test"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "sharp": "0.35.5"
+  }
+}

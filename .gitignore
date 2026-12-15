@@ -1,0 +1,11 @@
+node_modules/
+local/
+out/
+*.log
+.env*
+*.mp4
+*.m4a
+*.wav
+*.mp3
+.DS_Store
+Thumbs.db
