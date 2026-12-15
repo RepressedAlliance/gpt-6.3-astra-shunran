@@ -31,6 +31,8 @@ john feat. 初音ミク　／　02:34　／　4,624 frames　／　30 fps</p>
 | ![正面、侧面和背面](docs/design/model.png) | ![裂面不同角度](docs/design/mask.png) |
 | [蓝玫瑰耳麦](docs/design/headset.png) | [面具碎片](docs/design/shards.png) |
 
+**手部设定**　手部采用偏非人化的造型设计，手指纤细修长，关节轮廓分明，搭配青色长甲，保留原作角色的恶魔感。这一设计贯穿[持花](assets/lastFinger.png)、[翻报纸](src/render.cjs#L5967)、[握瓶](assets/sip.png)、[使用手机](assets/handglass.png)等多个镜头。
+
 黑发上的青色发束、红色发框和蓝玫瑰在各个角度都有对应的参考图。想对照原画和成片，可以先打开[侧脸原画](assets/source/profile.png)，再运行下面三行命令。
 
 ```sh

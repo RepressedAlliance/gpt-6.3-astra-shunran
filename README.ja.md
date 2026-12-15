@@ -31,6 +31,8 @@ john feat. 初音ミク　／　02:34　／　4,624 frames　／　30 fps</p>
 | ![ミクの三面図](docs/design/model.png) | ![仮面の三面図](docs/design/mask.png) |
 | [青い薔薇のヘッドセット](docs/design/headset.png) | [破片](docs/design/shards.png) |
 
+**手のデザイン**　原作のキャラクターが持つ悪魔のような雰囲気を残すため、指は細く長く、関節の輪郭はくっきりと描き、青緑色の長い爪を合わせました。[薔薇をつまむ](assets/lastFinger.png)、[新聞をめくる](src/render.cjs#L5967)、[瓶を握る](assets/sip.png)、[スマートフォンを操作する](assets/handglass.png)といった場面に共通する造形です。
+
 Node.js 22.12 以上（24 推奨）と FFmpeg を用意し、プロジェクトのルートで実行します。
 
 ```sh

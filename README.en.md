@@ -31,6 +31,8 @@ The PV was made in **Codex**. Native audio input in **GPT-6.3 Astra** helped loc
 | ![Character turnaround](docs/design/model.png) | ![Mask turnaround](docs/design/mask.png) |
 | [Rose headset](docs/design/headset.png) | [Fragments](docs/design/shards.png) |
 
+**Hand design**　Long, slender fingers, sharply defined knuckles and long turquoise nails give Miku’s hands a slightly inhuman silhouette, echoing the demonic look of the character in the original video. The same features appear as she [holds the rose](assets/lastFinger.png), [turns the newspaper page](src/render.cjs#L5967), [grips the bottle](assets/sip.png) and [uses her phone](assets/handglass.png).
+
 Install Node.js 22.12+ (24 recommended) and FFmpeg. Run from the project root.
 
 ```sh
